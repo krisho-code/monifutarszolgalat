@@ -20,7 +20,7 @@ const loadingStatus = document.getElementById("loading-status");
 // Status messages
 const statusMessages = [
   "Manók ébresztése és adatbázis kapcsolása...",
-  "Kasmír-puhaság index ellenőrzése (100%)...",
+  "Izmok feltérképezése...",
   "Szán útvonaltervezés a megadott címre...",
 ];
 

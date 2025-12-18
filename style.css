@@ -660,3 +660,9 @@ p.gift-emoji {
   font-size: 3rem;
   margin-bottom: 10px;
 }
+
+.image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
