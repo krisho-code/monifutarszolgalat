@@ -3,7 +3,7 @@
    ======================================== */
 
 // Constants
-const TRACKING_CODE = "SOFT-404";
+const TRACKING_CODE = "HEAVY-404";
 const LOADING_DURATION = 10000; // 10 seconds in milliseconds
 const STATUS_MESSAGE_INTERVAL = 3300; // ~3.3 seconds
 
